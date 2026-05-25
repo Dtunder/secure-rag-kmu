@@ -1,0 +1,10 @@
+langchain
+chromadb
+sentence-transformers
+streamlit
+PyPDF2
+python-dotenv
+pytest
+langchain-community
+langchain-huggingface
+langchain-chroma
