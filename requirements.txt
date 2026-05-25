@@ -8,3 +8,4 @@ pytest
 langchain-community
 langchain-huggingface
 langchain-chroma
+requests

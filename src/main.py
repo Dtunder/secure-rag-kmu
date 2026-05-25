@@ -1,5 +1,10 @@
+from dotenv import load_dotenv
+
 from .rag_pipeline import ingest_documents, query
 from .llm_interface import generate_answer
+
+# Load environment variables
+load_dotenv()
 
 def run_demo() -> None:
     print("--- SecureRAG-KMU Demo ---")

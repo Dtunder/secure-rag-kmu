@@ -2,8 +2,13 @@ import streamlit as st
 import tempfile
 import os
 from PyPDF2 import PdfReader
+from dotenv import load_dotenv
+
 from src.rag_pipeline import ingest_documents, query
 from src.llm_interface import generate_answer
+
+# Load environment variables
+load_dotenv()
 
 st.set_page_config(page_title="SecureRAG-KMU", page_icon="🔒")
 st.title("SecureRAG-KMU: 100% Local Document Chat")
